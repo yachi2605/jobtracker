@@ -1,0 +1,16 @@
+# Never publish real credentials, private emails, exports, or local configs
+.env
+.env.*
+!.env.example
+*.secret.*
+secrets.*
+credentials.json
+token.json
+script-properties.local.*
+.clasp.json
+.clasprc.json
+node_modules/
+.DS_Store
+*.log
+private/
+exports/
